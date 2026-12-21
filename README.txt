@@ -1,4 +1,4 @@
-![image]/blob/main/image/Overview%20of%20the%20study%20design.png
+![image](image/Overview of the study design.png)
 Python version: 3.10.19
 R version: 4.5.2
 
